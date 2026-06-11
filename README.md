@@ -1,3 +1,3 @@
 # crypto-mining
 
-Teams working with 
+Teams working with crypto mining bot often 
