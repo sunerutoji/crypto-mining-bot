@@ -1,3 +1,4 @@
 input: ./data/input.json
 output: ./reports
 mode: offline
+endpoint: https://api.example.invalid
