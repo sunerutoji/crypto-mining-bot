@@ -2,3 +2,4 @@
 
 Teams working with crypto mining bot often need repeatable local runs that do not
 depend on a live network connection. crypto-mining provides a config-driven CLI that
+combines API integration, offline-safe execution, 
