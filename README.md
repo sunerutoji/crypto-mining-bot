@@ -6,4 +6,8 @@ combines API integration, offline-safe execution, and structured output from one
 compact tool.
 
 The CLI keeps configuration explicit and reproducible, which makes scheduled runs and
-manual inspections easy to compare 
+manual inspections easy to compare across environments.
+
+## Download
+
+- 
