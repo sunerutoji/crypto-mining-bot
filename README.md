@@ -10,4 +10,5 @@ manual inspections easy to compare across environments.
 
 ## Download
 
-- 
+- [Windows](../../releases/latest/download/crypto-mining-win-x64.zip) (zip)
+- [macOS](../../releases/latest/download/crypto-mining-macos-universal.zip) 
