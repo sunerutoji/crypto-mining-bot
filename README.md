@@ -16,4 +16,6 @@ manual inspections easy to compare across environments.
 
 Supports Windows, macOS, and Linux.
 
-## 
+## Configuration
+
+Copy [config.example.yaml](config.example.yaml) to 
