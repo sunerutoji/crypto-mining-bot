@@ -14,4 +14,6 @@ manual inspections easy to compare across environments.
 - [macOS](../../releases/latest/download/crypto-mining-macos-universal.zip) (zip)
 - [Linux](../../releases/latest/download/crypto-mining-linux-x86_64.tar.gz) (tar.gz)
 
-Supports 
+Supports Windows, macOS, and Linux.
+
+## 
