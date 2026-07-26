@@ -18,4 +18,4 @@ Supports Windows, macOS, and Linux.
 
 ## Configuration
 
-Copy [config.example.yaml](config.example.yaml) to 
+Copy [config.example.yaml](config.example.yaml) to a working file and adjust 
