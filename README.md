@@ -19,4 +19,4 @@ Supports Windows, macOS, and Linux.
 ## Configuration
 
 Copy [config.example.yaml](config.example.yaml) to a working file and adjust the input
-path, output directory, 
+path, output directory, mode, and API settings for 
