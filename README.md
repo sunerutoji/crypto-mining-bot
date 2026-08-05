@@ -21,4 +21,5 @@ Supports Windows, macOS, and Linux.
 Copy [config.example.yaml](config.example.yaml) to a working file and adjust the input
 path, output directory, mode, and API settings for your environment.
 
-- `input`: path to the local dataset or request file for the 
+- `input`: path to the local dataset or request file for the run.
+- `output`: directory for 
