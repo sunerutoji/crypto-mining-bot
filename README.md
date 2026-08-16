@@ -24,4 +24,4 @@ path, output directory, mode, and API settings for your environment.
 - `input`: path to the local dataset or request file for the run.
 - `output`: directory for reports and structured result files.
 - `mode`: use `offline` for local-only execution or `api` for live requests.
-- 
+- `endpoint`: optional API base URL 
