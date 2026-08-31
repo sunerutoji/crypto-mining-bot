@@ -29,3 +29,5 @@ path, output directory, mode, and API settings for your environment.
 - `retries`: number of retry attempts for transient API failures.
 
 ```yaml
+input: ./data/input.json
+output: ./reports
