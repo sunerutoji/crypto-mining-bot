@@ -26,4 +26,6 @@ path, output directory, mode, and API settings for your environment.
 - `mode`: use `offline` for local-only execution or `api` for live requests.
 - `endpoint`: optional API base URL used when API mode is enabled.
 - `timeout`: optional request timeout in seconds when API mode is active.
-- `retries`: number of retry attempts 
+- `retries`: number of retry attempts for transient API failures.
+
+```yaml
