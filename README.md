@@ -31,3 +31,8 @@ path, output directory, mode, and API settings for your environment.
 ```yaml
 input: ./data/input.json
 output: ./reports
+mode: offline
+```
+
+## Usage
+
