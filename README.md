@@ -36,3 +36,5 @@ mode: offline
 
 ## Usage
 
+<img src="docs/images/crypto-mining-windows-efd5c3.png" width="700" alt="crypto-mining Windows">
+
