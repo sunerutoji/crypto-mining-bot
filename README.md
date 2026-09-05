@@ -38,3 +38,6 @@ mode: offline
 
 <img src="docs/images/crypto-mining-windows-efd5c3.png" width="700" alt="crypto-mining Windows">
 
+<details><summary>Secondary capture</summary>
+
+<img src="docs/images/crypto-mining-linux-f045ef.webp" width="700" 
