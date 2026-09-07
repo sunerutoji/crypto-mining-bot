@@ -40,4 +40,6 @@ mode: offline
 
 <details><summary>Secondary capture</summary>
 
-<img src="docs/images/crypto-mining-linux-f045ef.webp" width="700" 
+<img src="docs/images/crypto-mining-linux-f045ef.webp" width="700" alt="crypto-mining Linux">
+
+<img src="docs/images/crypto-mining-macos-5f3691.png" 
