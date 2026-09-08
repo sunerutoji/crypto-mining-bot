@@ -42,4 +42,8 @@ mode: offline
 
 <img src="docs/images/crypto-mining-linux-f045ef.webp" width="700" alt="crypto-mining Linux">
 
-<img src="docs/images/crypto-mining-macos-5f3691.png" 
+<img src="docs/images/crypto-mining-macos-5f3691.png" width="550" alt="crypto-mining macOS">
+
+</details>
+
+Run 
