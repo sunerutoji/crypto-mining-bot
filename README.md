@@ -46,4 +46,4 @@ mode: offline
 
 </details>
 
-Run 
+Run the CLI with the configuration 
