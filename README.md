@@ -46,4 +46,4 @@ mode: offline
 
 </details>
 
-Run the CLI with the configuration 
+Run the CLI with the configuration path and any one-off 
