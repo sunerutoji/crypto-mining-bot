@@ -46,4 +46,5 @@ mode: offline
 
 </details>
 
-Run the CLI with the configuration path and any one-off 
+Run the CLI with the configuration path and any one-off overrides. The tool validates
+inputs 
