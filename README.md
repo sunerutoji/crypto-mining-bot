@@ -47,4 +47,5 @@ mode: offline
 </details>
 
 Run the CLI with the configuration path and any one-off overrides. The tool validates
-inputs first, then executes the selected workflow and records progress in 
+inputs first, then executes the selected workflow and records progress in the console.
+Use offline 
