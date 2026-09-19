@@ -48,4 +48,7 @@ mode: offline
 
 Run the CLI with the configuration path and any one-off overrides. The tool validates
 inputs first, then executes the selected workflow and records progress in the console.
-Use offline mode with local files or cached responses when external services 
+Use offline mode with local files or cached responses when external services are
+unavailable.
+
+- Check the 
