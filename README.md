@@ -51,4 +51,4 @@ inputs first, then executes the selected workflow and records progress in the co
 Use offline mode with local files or cached responses when external services are
 unavailable.
 
-- Check the 
+- Check the configuration summary before starting 
