@@ -53,4 +53,4 @@ unavailable.
 
 - Check the configuration summary before starting a long run.
 - Keep output folders separate for different datasets or schedules.
-- Export 
+- Export structured reports for downstream 
