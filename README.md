@@ -54,4 +54,5 @@ unavailable.
 - Check the configuration summary before starting a long run.
 - Keep output folders separate for different datasets or schedules.
 - Export structured reports for downstream checks and archives.
-- Use one-off flags to override the configuration file without editing 
+- Use one-off flags to override the configuration file without editing it.
+- Keep logs and 
