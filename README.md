@@ -55,4 +55,8 @@ unavailable.
 - Keep output folders separate for different datasets or schedules.
 - Export structured reports for downstream checks and archives.
 - Use one-off flags to override the configuration file without editing it.
-- Keep logs and exported reports together for repeatable 
+- Keep logs and exported reports together for repeatable comparisons.
+
+## Output
+
+![crypto-mining verification 
