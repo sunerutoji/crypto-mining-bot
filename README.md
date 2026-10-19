@@ -59,4 +59,6 @@ unavailable.
 
 ## Output
 
-![crypto-mining verification 
+![crypto-mining verification output](docs/images/crypto-mining-view1-547959.jpg)
+
+Every run writes 
