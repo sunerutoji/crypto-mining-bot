@@ -62,4 +62,5 @@ unavailable.
 ![crypto-mining verification output](docs/images/crypto-mining-view1-547959.jpg)
 
 Every run writes a readable summary plus machine-readable details. The report captures
-inputs, execution mode, warnings, and final values so results can 
+inputs, execution mode, warnings, and final values so results can be reviewed or
+compared across 
