@@ -65,4 +65,4 @@ Every run writes a readable summary plus machine-readable details. The report ca
 inputs, execution mode, warnings, and final values so results can be reviewed or
 compared across runs.
 
-Files are written atomically 
+Files are written atomically so interrupted runs do 
