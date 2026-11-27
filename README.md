@@ -67,3 +67,6 @@ compared across runs.
 
 Files are written atomically so interrupted runs do not leave partial reports behind.
 
+## Limitations
+
+- API mode 
