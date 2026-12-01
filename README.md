@@ -70,4 +70,4 @@ Files are written atomically so interrupted runs do not leave partial reports be
 ## Limitations
 
 - API mode depends on upstream availability, credentials, and rate limits.
-- 
+- Offline mode requires local inputs 
