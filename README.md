@@ -72,4 +72,5 @@ Files are written atomically so interrupted runs do not leave partial reports be
 - API mode depends on upstream availability, credentials, and rate limits.
 - Offline mode requires local inputs or previously cached data.
 - Outputs are informational and should be reviewed before operational or financial decisions.
-- Results should be validated against current 
+- Results should be validated against current upstream data before production use.
+
