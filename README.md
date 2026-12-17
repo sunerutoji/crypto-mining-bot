@@ -74,4 +74,4 @@ Files are written atomically so interrupted runs do not leave partial reports be
 - Outputs are informational and should be reviewed before operational or financial decisions.
 - Results should be validated against current upstream data before production use.
 
-Released under the MIT 
+Released under the MIT License. See [LICENSE](LICENSE) for details.
